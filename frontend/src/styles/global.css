@@ -1,0 +1,15 @@
+/* ... existing code ... */
+.paper-write-page {
+  padding: 24px;
+}
+
+.paper-write-page .ant-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.paper-write-page .ant-input,
+.paper-write-page .ant-input-textarea {
+  width: 100%;
+}
+/* ... existing code ... */

@@ -1,0 +1,17 @@
+{
+  "devDependencies": {
+    "@types/react": "^19.1.12"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.0.1",
+    "antd": "^5.27.3",
+    "echarts": "^5.6.0",
+    "echarts-for-react": "^3.0.2",
+    "next": "^15.5.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-error-boundary": "^6.0.0",
+    "recharts": "^3.2.0",
+    "zustand": "^5.0.8"
+  }
+}
